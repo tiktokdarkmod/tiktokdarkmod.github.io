@@ -23,152 +23,263 @@
 <link rel="icon" type="image/png" href="assets/avatar.png">
 <link rel="apple-touch-icon" href="assets/avatar.png">
 <!-- Verification meta tags for the new domain go here -->
+<meta name="theme-color" content="#111211">
 <style>
-@font-face{font-family:'Manrope';src:url('assets/Manrope.ttf') format('truetype');font-weight:200 800;font-display:swap}
-:root{--bg:#0D0D0F;--text:#F4F4F2;--muted:#9A9AA3;--dim:#5A5A63;--line:#232329;--card:#141418;--btn:#F4F4F2}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding-left:24px;padding-right:24px}
-header{padding:34px 0}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;letter-spacing:-.01em}
-.brand svg{width:24px;height:24px;fill:var(--text)}
-.nav-links{display:flex;gap:22px;font-size:15px;color:var(--muted)}
-.nav-links a:hover{color:var(--text)}
-section{padding-top:88px;padding-bottom:88px}
-h1{font-size:clamp(40px,6vw,72px);line-height:1.04;font-weight:800;letter-spacing:-.03em}
-h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.02em;margin-bottom:42px}
-.hero{display:block;border-top:none;padding-top:64px;padding-bottom:24px}
-.hero > div{max-width:780px}
-.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 15px;margin-bottom:26px}
-.lead{margin-top:26px;color:var(--muted);font-size:clamp(17px,1.8vw,20px);line-height:1.62;max-width:680px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid transparent;transition:opacity .15s,background .15s}
-.btn-primary{background:var(--btn);color:#0D0D0F}
-.btn-primary:hover{opacity:.86}
-.btn-ghost{border-color:var(--line);color:var(--text)}
-.btn-ghost:hover{background:var(--card)}
-.meta{margin-top:28px;color:var(--dim);font-size:13px;line-height:1.6;word-break:break-all}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
-.card h3{font-size:18px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
-.card p{color:var(--muted);font-size:15px;line-height:1.65}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:st}
-.step{counter-increment:st;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
-.step:before{content:counter(st);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--muted);margin-bottom:14px}
-.step p{font-size:15px;line-height:1.65;color:var(--muted)}
-.step p b{color:var(--text);font-weight:600}
-.faq{display:grid;gap:14px;max-width:860px}
-.prose{max-width:860px;display:grid;gap:18px;color:var(--muted);font-size:16.5px;line-height:1.8}
-.prose b{color:var(--text);font-weight:600}
-details{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 22px}
-summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';color:var(--dim);font-size:22px;font-weight:400;line-height:1}
-details[open] summary:after{content:'−'}
-details p{color:var(--muted);font-size:15.5px;line-height:1.68;padding:0 0 24px;max-width:760px}
-details a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
-footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);font-size:14px}
-.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
-.foot a{color:var(--muted)}
-.foot a:hover{color:var(--text)}
-@media(max-width:880px){
-  .hero{padding-top:36px;padding-bottom:8px}
-  .features{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr 1fr}
+@font-face {
+  font-family: Manrope;
+  src: url("assets/Manrope.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
 }
-@media(max-width:560px){
-  .nav-links{display:none}
-  .features,.steps{grid-template-columns:1fr}
-  section{padding-top:60px;padding-bottom:60px}
-  h2{margin-bottom:32px}
+:root {
+  color-scheme: dark;
+  --bg: #111211;
+  --ink: #f3f1e9;
+  --sub: #b7b9b1;
+  --quiet: #9b9f95;
+  --rule: #373a35;
+  --surface: #1b1d1a;
+  --mint: #bcf6cb;
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Manrope, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, dl, dd, figure, ol { margin: 0; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+::selection { color: #141912; background: var(--mint); }
+.wrap { width: min(100% - clamp(36px, 8vw, 112px), 1170px); margin-inline: auto; }
+.skip { position: absolute; z-index: 3; left: 18px; top: 8px; transform: translateY(-180%); background: var(--mint); color: var(--bg); padding: 8px 14px; }
+.skip:focus { transform: none; }
+.nav, .nav-links, .brand, .actions, .foot { display: flex; align-items: center; }
+.nav { min-height: 84px; justify-content: space-between; gap: 20px; }
+.brand { gap: 9px; font-size: 19px; font-weight: 800; letter-spacing: -.035em; word-spacing: .04em; }
+.brand svg { width: 23px; height: 23px; fill: var(--ink); }
+.nav-links { gap: clamp(16px, 3vw, 42px); font-size: 14px; font-weight: 600; color: var(--sub); }
+.nav-links a, .brand, .foot a { display: inline-flex; min-height: 44px; align-items: center; }
+.nav-links a:hover, .foot a:hover, .text-link:hover { color: var(--mint); }
+.external svg { width: 11px; height: 11px; margin-left: 5px; }
+section[id] { scroll-margin-block-start: 20px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(24px, 4vw, 60px); align-items: center; padding-block: clamp(38px, 6vw, 90px) clamp(45px, 7vw, 100px); }
+.kicker, .section-index, .specs dt, .archive-tag { font: 600 12px/1.45 var(--mono); letter-spacing: .075em; text-transform: uppercase; }
+.kicker { display: flex; align-items: center; gap: 10px; color: var(--mint); }
+.kicker::before { content: ""; display: inline-block; width: 24px; height: 2px; background: currentColor; }
+h1 { margin: 20px 0 23px; font-size: clamp(64px, 7vw, 104px); line-height: .96; letter-spacing: -.06em; word-spacing: .045em; font-weight: 800; }
+.lead { font-size: clamp(18px, 1.6vw, 23px); line-height: 1.52; letter-spacing: -.02em; max-width: 39ch; }
+.actions { flex-wrap: wrap; gap: 12px 24px; margin-block: 27px 19px; }
+.btn { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: 14px; font-size: 15px; font-weight: 800; }
+.btn-primary { color: #16231b; background: var(--mint); border-radius: 6px; padding: 12px 22px; }
+.btn-primary:hover { background: #d8ffe2; }
+.btn-primary svg { width: 17px; height: 17px; }
+.text-link { text-decoration: underline; text-underline-offset: .28em; text-decoration-color: #82867b; }
+.release-note { font-size: 14px; color: var(--sub); }
+.sleeve { width: 100%; max-width: 525px; justify-self: end; }
+.sleeve svg { display: block; width: 100%; height: auto; }
+.release-file { grid-column: 1/-1; display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: start; padding: 22px clamp(18px, 3vw, 38px); background: var(--surface); border-radius: 8px; }
+.specs { display: flex; flex-wrap: wrap; gap: 14px clamp(20px, 5vw, 82px); }
+.specs dt { font-size: 10px; color: var(--quiet); margin-bottom: 3px; }
+.specs dd { font-weight: 700; font-size: 16px; }
+.checksum { max-width: 33ch; justify-self: end; align-self: center; font: 13px/1.6 var(--mono); color: var(--sub); }
+.checksum summary { padding: 9px 0; cursor: pointer; }
+.checksum code { overflow-wrap: anywhere; display: block; color: var(--ink); }
+.block { padding-block: clamp(34px, 5.2vw, 76px); }
+.section-index { display: block; color: var(--mint); margin-bottom: 10px; }
+h2 { font-size: clamp(32px, 4.3vw, 59px); line-height: 1.07; letter-spacing: -.058em; font-weight: 750; text-wrap: balance; }
+h3 { font-size: clamp(19px, 1.8vw, 24px); line-height: 1.23; letter-spacing: -.035em; font-weight: 750; }
+.features { margin-top: clamp(22px, 3vw, 40px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.card { padding: clamp(20px, 2.4vw, 33px); background: var(--surface); border-radius: 7px; }
+.card .icon { width: 27px; height: 27px; margin-bottom: 19px; display: block; color: var(--mint); fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.card p, .faq p, .step p, .prose { color: var(--sub); }
+.card p { font-size: 15px; line-height: 1.65; margin-top: 10px; }
+.split { display: grid; grid-template-columns: minmax(0, .77fr) minmax(0, 1.23fr); align-items: start; gap: clamp(20px, 6vw, 96px); }
+.prose { font-size: 16px; line-height: 1.78; max-width: 68ch; }
+.prose p + p { margin-top: 1em; }
+.prose b, .step b { font-weight: 700; color: var(--ink); }
+.prose a, .faq a { text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
+.steps { list-style: none; counter-reset: step; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 3vw, 42px); margin-top: clamp(22px, 3vw, 42px); }
+.step { counter-increment: step; border-top: 1px solid var(--rule); padding-top: 13px; }
+.step::before { content: counter(step, decimal-leading-zero); font: 500 15px/1.4 var(--mono); color: var(--mint); }
+.step p { margin-top: 11px; font-size: 15px; overflow-wrap: break-word; }
+.faq { min-width: 0; }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq details:first-child { border-top: 1px solid var(--rule); }
+.faq summary { list-style: none; cursor: pointer; min-height: 54px; padding: 16px 3px; display: flex; align-items: center; justify-content: space-between; gap: 18px; font-size: clamp(16px, 1.45vw, 20px); font-weight: 650; line-height: 1.45; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--mint); font: 22px/1 var(--mono); flex: 0 0 1em; text-align: center; }
+.faq details[open] summary::after { content: "−"; }
+.faq p { padding: 0 3px 20px; line-height: 1.7; }
+.foot { padding-block: 26px 36px; margin-top: 32px; border-top: 1px solid var(--rule); justify-content: space-between; flex-wrap: wrap; gap: 8px 28px; color: var(--quiet); font-size: 13px; }
+@media (max-width: 850px) {
+  .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero { grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 26px; }
+  h1 { font-size: clamp(56px, 7.7vw, 74px); }
+  .split { grid-template-columns: minmax(0, .67fr) minmax(0, 1.33fr); gap: 28px; }
+}
+@media (max-width: 650px) {
+  .nav { flex-wrap: wrap; gap: 0 12px; min-height: 0; padding-block: 10px 0; }
+  .nav-links { width: 100%; justify-content: space-between; gap: 4px 10px; font-size: 13px; flex-wrap: wrap; }
+  .hero, .split { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: 34px 20px; gap: 22px; }
+  h1 { font-size: clamp(54px, 12.5vw, 76px); margin-block: 13px 15px; }
+  .actions { margin-block: 18px 10px; gap: 4px 14px; }
+  .actions .btn { font-size: 14px; }
+  .btn-primary { padding-inline: 16px; gap: 10px; }
+  .sleeve { width: min(100%, 390px); justify-self: center; }
+  .release-file { grid-template-columns: 1fr; gap: 5px; }
+  .specs { justify-content: space-between; gap: 10px; }
+  .checksum { justify-self: start; max-width: 100%; }
+  .block { padding-block: 34px; }
+  .split { gap: 20px; }
+}
+@media (max-width: 480px) {
+  .features, .steps { grid-template-columns: 1fr; }
+  .features { gap: 8px; }
+  .card { display: grid; grid-template-columns: 26px minmax(0, 1fr); align-items: start; gap: 5px 13px; }
+  .card .icon { width: 24px; height: 24px; margin: 0; }
+  .card p { grid-column: 2; margin: 0; }
+  .step { display: grid; grid-template-columns: 32px 1fr; gap: 10px; }
+  .step p { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#content">К содержанию</a>
 <header class="wrap">
   <div class="nav">
     <a class="brand" href="./">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
       TikTok Dark
     </a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Основная навигация">
       <a href="#features">Возможности</a>
       <a href="#install">Установка</a>
       <a href="#faq">Вопросы</a>
-      <a href="https://t.me/tiktokdarkmod" rel="noopener">Telegram</a>
+      <a href="https://t.me/tiktokdarkmod" rel="noopener" class="external">Telegram<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="wrap hero">
+<main id="content" tabindex="-1">
+  <section class="wrap hero" aria-labelledby="hero-title">
     <div>
-      <span class="tag">Тикток мод для Android · версия 1.2 · без обязательных обновлений</span>
-      <h1>Тикток мод<br>TikTok Dark</h1>
-      <p class="lead">Скачать тикток мод для Android с полной тёмной темой: комментарии, профиль, меню и шторки — всё тёмное. Плюс открытая лента со сменой региона, скачивание видео без водяного знака и чистая лента без рекламы и трансляций. Никаких обязательных и «аварийных» обновлений — приложение не блокируется и работает, пока ты сам не решишь обновиться.</p>
+      <span class="kicker">Тикток мод для Android</span>
+      <h1 id="hero-title">TikTok Dark</h1>
+      <p class="lead">Тёмная тема не заканчивается на ленте. Комментарии, профиль и меню тоже остаются тёмными.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://t.me/tiktokdarkmod" rel="noopener">Скачать APK в Telegram</a>
-        <a class="btn btn-ghost" href="#install">Как установить</a>
+        <a class="btn btn-primary" href="https://t.me/tiktokdarkmod" rel="noopener">Скачать APK в Telegram <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 15.5 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn text-link" href="#install">Как установить</a>
       </div>
-      <p class="meta">Последняя версия 1.2 · Android 8+ · arm64 · 380 MB · SHA-256 23673e551be04dba1b38ecb45540a99abdd5a2c0f9538b9882ee769efe0730d9</p>
+      <p class="release-note">Без обязательных обновлений. Ты сам решаешь, когда обновиться.</p>
     </div>
-</section>
+    <div class="sleeve" aria-hidden="true">
+      <svg viewBox="0 0 492 378" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <defs>
+          <pattern id="screen-dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#19221e"/></pattern>
+          <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0v6" stroke="#283b30" stroke-width="2"/></pattern>
+          <clipPath id="jacket-print"><rect x="36" y="46" width="262" height="234"/></clipPath>
+        </defs>
+        <g transform="rotate(-7 247 195)">
+          <circle cx="323" cy="196" r="151" fill="#262b28" stroke="#565d54" stroke-width="1.5"/>
+          <g fill="none" stroke="#4a514a" stroke-width="1" opacity=".8"><circle cx="323" cy="196" r="149"/><circle cx="323" cy="196" r="145.35"/><circle cx="323" cy="196" r="141.7"/><circle cx="323" cy="196" r="138.05"/><circle cx="323" cy="196" r="134.4"/><circle cx="323" cy="196" r="130.75"/><circle cx="323" cy="196" r="127.1"/><circle cx="323" cy="196" r="123.45"/><circle cx="323" cy="196" r="119.8"/><circle cx="323" cy="196" r="116.15"/><circle cx="323" cy="196" r="112.5"/><circle cx="323" cy="196" r="108.85"/><circle cx="323" cy="196" r="105.2"/><circle cx="323" cy="196" r="101.55000000000001"/><circle cx="323" cy="196" r="97.9"/><circle cx="323" cy="196" r="94.25"/><circle cx="323" cy="196" r="90.6"/><circle cx="323" cy="196" r="86.95"/><circle cx="323" cy="196" r="83.3"/><circle cx="323" cy="196" r="79.65"/><circle cx="323" cy="196" r="76"/><circle cx="323" cy="196" r="72.35000000000001"/><circle cx="323" cy="196" r="68.7"/><circle cx="323" cy="196" r="65.05"/><circle cx="323" cy="196" r="61.400000000000006"/></g>
+          <g stroke="#889087" stroke-width="1.5" opacity=".42" fill="none" stroke-dasharray="53 460 25 800"><circle cx="323" cy="196" r="86" transform="rotate(22 323 196)"/><circle cx="323" cy="196" r="101" transform="rotate(22 323 196)"/><circle cx="323" cy="196" r="125" transform="rotate(22 323 196)"/><circle cx="323" cy="196" r="142" transform="rotate(22 323 196)"/></g>
+          <circle cx="323" cy="196" r="52" fill="#bbc9b8"/><circle cx="323" cy="196" r="45" fill="none" stroke="#788573"/>
+          <path d="M313 159h20m-16 4h12M309 225h27m-23 4h18" stroke="#475345" stroke-width="2"/>
+          <circle cx="323" cy="196" r="5" fill="#161816"/>
+          <path fill="#0c0e0c" opacity=".56" d="M26 37h290v306H26z"/>
+          <path fill="#b5e3bf" stroke="#d1efd5" d="M21 31h290v303H21z"/>
+          <path fill="url(#screen-dots)" opacity=".17" d="M21 31h290v303H21z"/>
+          <path d="M36 58h260M36 284h260" stroke="#344639" stroke-width="1.3"/>
+          <g font-family="ui-monospace, monospace" fill="#263c2d" font-weight="700" font-size="9" letter-spacing="1.2">
+            <text x="36" y="50">TIKTOK DARK</text><text x="297" y="50" text-anchor="end">TD / 1.2</text>
+          </g>
+          <g clip-path="url(#jacket-print)">
+            <g transform="translate(48 69) rotate(-8 117 115)">
+              <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" transform="translate(38 18) scale(8.7)" fill="url(#hatch)"/>
+              <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" transform="translate(22 11) scale(8.7)" fill="#b5e3bf" stroke="#263c2d" stroke-width=".15"/>
+              <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" transform="translate(10 4) scale(8.7)" fill="#19251e"/>
+            </g>
+          </g>
+          <text x="36" y="312" font-family="Manrope, sans-serif" font-weight="800" font-size="21" letter-spacing="-1.3" fill="#1e3024">TikTok Dark</text>
+          <g fill="#283a2b"><rect x="242" y="295" width="1" height="15"/><rect x="244.6" y="295" width="2" height="15"/><rect x="247.2" y="295" width="0.8" height="15"/><rect x="249.8" y="295" width="1.6" height="15"/><rect x="252.4" y="295" width="1" height="15"/><rect x="255" y="295" width="2" height="15"/><rect x="257.6" y="295" width="0.8" height="15"/><rect x="260.2" y="295" width="1.6" height="15"/><rect x="262.8" y="295" width="1" height="15"/><rect x="265.4" y="295" width="2" height="15"/><rect x="268" y="295" width="0.8" height="15"/><rect x="270.6" y="295" width="1.6" height="15"/><rect x="273.2" y="295" width="1" height="15"/><rect x="275.8" y="295" width="2" height="15"/><rect x="278.4" y="295" width="0.8" height="15"/><rect x="281" y="295" width="1.6" height="15"/><rect x="283.6" y="295" width="1" height="15"/><rect x="286.2" y="295" width="2" height="15"/><rect x="288.8" y="295" width="0.8" height="15"/><rect x="291.4" y="295" width="1.6" height="15"/><rect x="294" y="295" width="1" height="15"/></g>
+        </g>
+      </svg>
+    </div>
+    <div class="release-file">
+      <dl class="specs">
+        <div><dt>Версия</dt><dd>1.2</dd></div>
+        <div><dt>Система</dt><dd>Android 8+</dd></div>
+        <div><dt>Архитектура</dt><dd>arm64</dd></div>
+        <div><dt>Размер</dt><dd>380 МБ</dd></div>
+      </dl>
+      <details class="checksum"><summary>SHA-256 файла</summary><code>23673e551be04dba1b38ecb45540a99abdd5a2c0f9538b9882ee769efe0730d9</code></details>
+    </div>
+  </section>
 
-  <section class="wrap" id="features">
-    <h2>Что умеет тикток мод TikTok Dark</h2>
+  <section class="wrap block" id="features">
+    <div class="section-head"><span class="section-index">01 / Возможности</span>
+      <h2>Что умеет TikTok Dark</h2></div>
     <div class="features">
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.6 15.7A8 8 0 0 1 8.3 4.4a8 8 0 1 0 11.3 11.3Z"/><path d="M16.5 3.2v4.6M14.2 5.5h4.6"/></svg>
         <h3>Полная тёмная тема</h3>
         <p>Тёмные комментарии, профиль, меню, шторки и настройки — как тёмная тема TikTok на iOS, только на Android и везде, а не наполовину.</p>
       </div>
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.2"/><ellipse cx="12" cy="12" rx="3.5" ry="8.2"/><path d="M4.5 9.2h15m-15 5.6h15"/></svg>
         <h3>Смена региона и открытая лента</h3>
         <p>Казахстан, США, Европа и ещё 180+ стран. Подмена SIM-региона и оператора возвращает нормальную, не заблокированную ленту и постинг.</p>
       </div>
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5v11m-4-4 4 4 4-4M4.5 15.5v4h15v-4"/></svg>
         <h3>Скачивание без водяного знака</h3>
         <p>Кнопка «Скачать» прямо в меню «Поделиться» у видео. Выбор качества, файл без водяного знака.</p>
       </div>
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5h16M4 12h10M4 18.5h7"/><path d="m15 17 2 2 4-5"/></svg>
         <h3>Чистая лента</h3>
         <p>Отключение рекламы, трансляций, фотографий, историй и сериалов — переключателями в меню мода.</p>
       </div>
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 6h4m5 0h8M3.5 12h10m5 0h2M3.5 18h3m5 0h9"/><circle cx="10" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="9" cy="18" r="2.4"/></svg>
         <h3>Своё меню настроек</h3>
         <p>Все функции в одном тёмном экране: Настройки TikTok → Настройки мода. Регион, тумблеры и проверка обновлений.</p>
       </div>
       <div class="card">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 10a7.7 7.7 0 0 1 13-4L20 8.5M20 4v4.5h-4.5M19.5 14a7.7 7.7 0 0 1-13 4L4 15.5M4 20v-4.5h4.5"/></svg>
         <h3>Без обязательных обновлений</h3>
         <p>Никаких принудительных и «аварийных» обновлений, которые блокируют приложение. Новая версия — только по желанию, в Telegram-канале.</p>
       </div>
     </div>
   </section>
 
-  <section class="wrap" id="about">
-    <h2>Тикток мод для Android — что это</h2>
+  <section class="wrap block split" id="about">
+    <div class="section-head"><span class="section-index">02 / О моде</span>
+      <h2>Что меняется в приложении</h2></div>
     <div class="prose">
       <p>TikTok Dark — неофициальный <b>тикток мод для Android</b>, который включает полную тёмную тему на уровне приложения. В отличие от штатной тёмной темы TikTok, здесь тёмными становятся не только лента и меню, но и комментарии, профиль, шторки и настройки.</p>
       <p><b>Скачать тикток мод</b> можно бесплатно: APK весит 380 МБ и работает на Android 8.0+ (arm64). В сборке есть смена региона и оператора (Казахстан, США, Европа и ещё 180+ стран), открытая лента, скачивание видео без водяного знака, отключение рекламы, трансляций, фотографий, историй и сериалов.</p>
-      <p>Скачать APK тикток мода можно в <a href="https://t.me/tiktokdarkmod" rel="noopener" style="color:var(--text);text-decoration:underline;text-underline-offset:3px">Telegram-канале @tiktokdarkmod</a> — файл опубликован в канале. В приложении есть своя проверка обновлений: уведомление появляется только тогда, когда новая версия действительно вышла. <b>Последняя версия тикток мода</b> на сегодня — 1.2 (2026).</p>
+      <p>Скачать APK тикток мода можно в <a href="https://t.me/tiktokdarkmod" rel="noopener">Telegram-канале @tiktokdarkmod</a> — файл опубликован в канале. В приложении есть своя проверка обновлений: уведомление появляется только тогда, когда новая версия действительно вышла. <b>Последняя версия тикток мода</b> на сегодня — 1.2 (2026).</p>
       <p><b>Без обязательных обновлений.</b> В TikTok Dark нет принудительных и «критических» обновлений: приложение не требует обновиться и не блокирует работу. Новая версия выходит в Telegram-канале — её можно установить поверх текущей, когда удобно.</p>
     </div>
   </section>
 
-  <section class="wrap" id="install">
-    <h2>Как скачать и установить тикток мод</h2>
-    <div class="steps">
-      <div class="step"><p><b>Удали старый TikTok</b> или другой мод — у TikTok Dark своя подпись, поверх не встанет.</p></div>
-      <div class="step"><p><b>Разреши установку</b> из неизвестных источников в настройках Android.</p></div>
-      <div class="step"><p><b>Установи APK</b> TikTok_Dark_v1.2.apk и войди в аккаунт.</p></div>
-      <div class="step"><p><b>Открой Настройки → Настройки мода</b>: выбери регион, включи нужные функции.</p></div>
-    </div>
+  <section class="wrap block" id="install">
+    <div class="section-head"><span class="section-index">03 / Установка</span>
+      <h2>Как установить тикток мод</h2></div>
+    <ol class="steps">
+      <li class="step"><p><b>Удали старый TikTok</b> или другой мод — у TikTok Dark своя подпись, поверх не встанет.</p></li>
+      <li class="step"><p><b>Разреши установку</b> из неизвестных источников в настройках Android.</p></li>
+      <li class="step"><p><b>Установи APK</b> TikTok_Dark_v1.2.apk и войди в аккаунт.</p></li>
+      <li class="step"><p><b>Открой Настройки → Настройки мода</b>: выбери регион, включи нужные функции.</p></li>
+    </ol>
   </section>
 
-  <section class="wrap" id="faq">
-    <h2>Частые вопросы</h2>
+  <section class="wrap block split" id="faq">
+    <div class="section-head"><span class="section-index">04 / Справка</span>
+      <h2>Частые вопросы</h2></div>
     <div class="faq">
       <details open>
         <summary>Что такое TikTok Dark?</summary>
@@ -218,7 +329,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--dim);fon
   <div class="foot">
     <span>© 2026 TikTok Dark · неофициальный мод, не связан с TikTok</span>
     <span>
-      <a href="https://t.me/tiktokdarkmod" rel="noopener">Telegram</a>
+      <a href="https://t.me/tiktokdarkmod" rel="noopener" class="external">Telegram<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </span>
   </div>
 </footer>
